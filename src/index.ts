@@ -126,5 +126,5 @@ app.get('/events', async (c) => {
 export default app
 // Default Route - Hello Holo
 app.get('/', (c) => {
-  return c.text('Hello Holo!')
+  return c.text('Hello Silongan!')
 })
